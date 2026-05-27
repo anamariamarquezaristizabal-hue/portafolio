@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Ana Maria Marquez</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background-color:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#2E8B57;
+            color:white;
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+        }
+
+        .container{
+            width:90%;
+            max-width:1000px;
+            margin:30px auto;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            margin-bottom:20px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#2E8B57;
+            margin-bottom:15px;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        footer{
+            background:#2E8B57;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+        }
+
+        .contacto p{
+            margin-bottom:10px;
+        }
+
+        .highlight{
+            color:#2E8B57;
+            font-weight:bold;
+        }
+
+        .redes a{
+            display:block;
+            margin-bottom:10px;
+            text-decoration:none;
+            color:#333;
+            font-weight:bold;
+        }
+
+        .redes a:hover{
+            color:#2E8B57;
+        }
+
+        /* BOTÓN PDF */
+
+        .btn-pdf{
+            display:block;
+            margin:20px auto;
+            padding:15px 25px;
+            background:#2E8B57;
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn-pdf:hover{
+            background:#246b45;
+        }
+
+        /* CONFIGURACIÓN PARA IMPRIMIR */
+
+        @media print {
+
+            .btn-pdf{
+                display:none;
+            }
+
+            body{
+                background:white;
+            }
+
+            .card{
+                box-shadow:none;
+                border:1px solid #ddd;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ana Maria Marquez Aristizabal</h1>
+        <p>Estudiante de Gestión Administrativa | Emprendedora</p>
+    </header>
+
+    <!-- BOTÓN PDF -->
+    <button class="btn-pdf" onclick="generarPDF()">
+        Descargar Portafolio en PDF
+    </button>
+
+    <div class="container">
+
+        <section class="card">
+            <h2>Sobre Mí</h2>
+            <p>
+                Estudiante de segundo semestre de Tecnología en Gestión Administrativa en el ITM,
+                con conocimientos en Excel intermedio-avanzado y administración.
+                Soy una persona responsable, comprometida y con experiencia en emprendimiento y atención al cliente.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Información de Contacto</h2>
+
+            <div class="contacto">
+                <p><span class="highlight">Correo:</span> anamariamarquezaristizabal@gmail.com</p>
+                <p><span class="highlight">Teléfono:</span> 3183781186</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Redes Sociales</h2>
+
+            <div class="redes">
+                <a href="https://www.facebook.com/" target="_blank">
+                    Facebook: Ana Maria Marquez Aristizabal
+                </a>
+
+                <a href="https://www.instagram.com/ana.marquez1198/" target="_blank">
+                    Instagram: @ana.marquez1198
+                </a>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Estudios Académicos</h2>
+
+            <ul>
+                <li>
+                    Tecnología en Gestión Administrativa - ITM
+                    <br>
+                    Actualmente cursando segundo semestre.
+                </li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Habilidades</h2>
+
+            <ul>
+                <li>Excel Intermedio - Avanzado</li>
+                <li>Administración</li>
+                <li>Atención al cliente</li>
+                <li>Organización y gestión</li>
+                <li>Trabajo en equipo</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Experiencia</h2>
+
+            <p>
+                Desde enero de 2019 soy emprendedora en la venta de frutas y verduras,
+                desarrollando habilidades en administración de negocios, servicio al cliente
+                y manejo de inventario.
+            </p>
+
+            <br>
+
+            <p>
+                Desde el año 2023 soy madre y me dedico a mi hogar,
+                mientras continúo apoyando y trabajando en el negocio familiar
+                de frutas y verduras.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 - Portafolio de Ana Maria Marquez Aristizabal</p>
+    </footer>
+
+    <script>
+        function generarPDF(){
+            window.print();
+        }
+    </script>
+
+</body>
+</html>
